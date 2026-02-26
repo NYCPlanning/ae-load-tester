@@ -1,0 +1,7 @@
+services:
+  k6:
+    image: grafana/k6:latest
+    environment:
+      - HOST_OS=${HOST_OS}
+    volumes:
+      - ./tests:/tests
